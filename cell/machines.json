@@ -1,0 +1,8 @@
+{"_note":"Design targets for the open machines. Cutting energies (J/mm3) and limits are starting assumptions; replace them with measured values before trusting a cut.",
+ "sensors_required":["estop_ready","door_closed","extraction_on","person_clear","smoke_clear","homed"],
+ "machines":{
+  "OM-R1":{"kind":"spindle","envelope_mm":[610,610,100],"max_feed":5000,"rpm":[8000,24000],"spindle_w":1200,"efficiency":0.6,
+   "materials":{"aluminum 6061":{"j_mm3":0.9,"chip_mm":[0.01,0.05]},"hardwood":{"j_mm3":0.10,"chip_mm":[0.04,0.25]},"plywood":{"j_mm3":0.08,"chip_mm":[0.04,0.25]},"HDPE":{"j_mm3":0.08,"chip_mm":[0.05,0.25]},"acrylic":{"j_mm3":0.12,"chip_mm":[0.04,0.20]}}},
+  "OM-F1":{"kind":"hot_wire","envelope_mm":[600,400,1200],"max_feed":1200,"min_feed":60,
+   "materials":{"EPS foam":{},"XPS foam":{}}}},
+ "refused_materials":{"PVC":"releases hydrogen chloride when overheated","magnesium":"chips burn and water makes the fire worse","carbon fiber":"conductive, harmful dust; needs a sealed cell","MDF":"very fine dust; not until extraction has been measured","polyurethane foam":"toxic smoke from a hot wire"}}

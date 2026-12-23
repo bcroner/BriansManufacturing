@@ -1,0 +1,3 @@
+{"_note":"Sizing assumptions for one neighborhood facility. kg per person per day are planning guesses, not survey data.",
+ "ceiling_usd":100000000,"monthly_usd":33333333,"members":50000,"hours_per_day":16,
+ "kg_per_person_day":{"gummies and candy":0.020,"puffs and extruded snacks":0.015,"chips":0.025,"crackers and pretzels":0.020,"filled cakes":0.020,"cereal":0.020,"bars":0.015,"yogurt":0.040,"dips, salsa and hot sauce":0.020,"ice cream":0.030}}
