@@ -1,0 +1,2 @@
+{"machine":"OM-R1","material":"aluminum 6061","tool":{"diameter_mm":6.0,"flutes":1},"cut":{"depth_mm":0.5,"width_mm":6.0},"offset_mm":[100,100,20],
+ "gcode":"G21 G90\nS18000 M3\nG0 X0 Y0 Z5\nG1 Z-0.5 F360\nG1 X80 F540\nG1 Y40\nG1 X0\nG1 Y0\nG0 Z5\nM5\nM30"}

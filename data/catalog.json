@@ -1,0 +1,681 @@
+{
+ "tiers": {
+  "1": {
+   "price": "$10.0K",
+   "name": "Workshop"
+  },
+  "2": {
+   "price": "$1.00M",
+   "name": "Automated job shop and pilot kitchen"
+  },
+  "3": {
+   "price": "$100M",
+   "name": "Neighborhood facility"
+  },
+  "4": {
+   "price": "$10.0B",
+   "name": "Regional complex"
+  },
+  "5": {
+   "price": "$1.00T",
+   "name": "Full-stack network"
+  }
+ },
+ "processes": {
+  "print_plastic": {
+   "name": "3D print plastic",
+   "tier": 1
+  },
+  "route_sheet": {
+   "name": "Route wood, plastic and aluminum plate",
+   "tier": 1
+  },
+  "drill": {
+   "name": "Drill",
+   "tier": 1
+  },
+  "cut_foam": {
+   "name": "Hot-wire foam",
+   "tier": 1
+  },
+  "laser_thin": {
+   "name": "Laser-cut thin wood, card, leather",
+   "tier": 1
+  },
+  "cast_soft": {
+   "name": "Cast silicone and resin",
+   "tier": 1
+  },
+  "hand_assembly": {
+   "name": "Assemble by hand",
+   "tier": 1
+  },
+  "small_kitchen": {
+   "name": "Cook and bake in small batches (needs a SophiesBakeries $10.0K kitchen)",
+   "tier": 1
+  },
+  "mill_metal": {
+   "name": "Machine metal, robot-tended",
+   "tier": 2
+  },
+  "turn_metal": {
+   "name": "Turn metal",
+   "tier": 2
+  },
+  "sheet_metal": {
+   "name": "Cut and bend sheet metal",
+   "tier": 2
+  },
+  "weld": {
+   "name": "Robot weld",
+   "tier": 2
+  },
+  "print_metal": {
+   "name": "3D print metal",
+   "tier": 2
+  },
+  "powder_nylon": {
+   "name": "3D print nylon",
+   "tier": 2
+  },
+  "mold_small": {
+   "name": "Injection-mold small parts",
+   "tier": 2
+  },
+  "board_assembly": {
+   "name": "Assemble circuit boards",
+   "tier": 2
+  },
+  "measure": {
+   "name": "Measure and certify parts",
+   "tier": 2
+  },
+  "deposit_gummy": {
+   "name": "Cook, deposit and cure gummies",
+   "tier": 2
+  },
+  "culture": {
+   "name": "Pasteurize and culture dairy",
+   "tier": 2
+  },
+  "acid_fill": {
+   "name": "Cook, acidify and hot-fill sauces",
+   "tier": 2
+  },
+  "freeze": {
+   "name": "Churn and harden ice cream",
+   "tier": 2
+  },
+  "bake_batch": {
+   "name": "Batch-bake cakes, cookies and pretzels",
+   "tier": 2
+  },
+  "form_bar": {
+   "name": "Form and slab-cut bars",
+   "tier": 2
+  },
+  "wrap": {
+   "name": "Flow-wrap and label",
+   "tier": 2
+  },
+  "extrude": {
+   "name": "Extrude puffs, rings and shapes",
+   "tier": 3
+  },
+  "sheet_bake": {
+   "name": "Sheet, cut and tunnel-bake crackers",
+   "tier": 3
+  },
+  "shred": {
+   "name": "Shred and layer cooked wheat",
+   "tier": 3
+  },
+  "fry": {
+   "name": "Slice, fry and de-oil chips",
+   "tier": 3
+  },
+  "masa": {
+   "name": "Cook, mill and sheet corn",
+   "tier": 3
+  },
+  "fill_cake": {
+   "name": "Bake, inject and wrap filled cakes",
+   "tier": 3
+  },
+  "season": {
+   "name": "Coat and season",
+   "tier": 3
+  },
+  "high_pressure": {
+   "name": "High-pressure process chilled foods",
+   "tier": 3
+  },
+  "pack_retail": {
+   "name": "Pack retail bags, tubs and cartons",
+   "tier": 3
+  },
+  "supplement": {
+   "name": "Dietary supplement suite",
+   "tier": 3
+  },
+  "mold_large": {
+   "name": "Mold large plastic parts",
+   "tier": 3
+  },
+  "furniture": {
+   "name": "Build furniture and cabinets",
+   "tier": 3
+  },
+  "appliance": {
+   "name": "Assemble appliances",
+   "tier": 3
+  },
+  "board_fab": {
+   "name": "Make bare circuit boards",
+   "tier": 3
+  },
+  "battery_pack": {
+   "name": "Build battery packs from cells",
+   "tier": 3
+  },
+  "device_final": {
+   "name": "Assemble phones, computers and robots",
+   "tier": 3
+  },
+  "kit": {
+   "name": "Pack and test complete kits",
+   "tier": 3
+  },
+  "stamp_body": {
+   "name": "Stamp, join and paint vehicle bodies",
+   "tier": 4
+  },
+  "powertrain": {
+   "name": "Cast and machine engines and motors",
+   "tier": 4
+  },
+  "cells": {
+   "name": "Make battery cells",
+   "tier": 4
+  },
+  "vehicle_final": {
+   "name": "Final vehicle assembly",
+   "tier": 4
+  },
+  "composites": {
+   "name": "Lay up and cure large composites",
+   "tier": 4
+  },
+  "aircraft_final": {
+   "name": "Aircraft final assembly and flight test",
+   "tier": 4
+  },
+  "fab_mature": {
+   "name": "Make mature-node chips (about 28 nm and older)",
+   "tier": 4
+  },
+  "chip_package": {
+   "name": "Package and test chips",
+   "tier": 4
+  },
+  "fab_leading": {
+   "name": "Make leading-edge logic chips",
+   "tier": 5
+  },
+  "fab_memory": {
+   "name": "Make DRAM and stacked memory",
+   "tier": 5
+  },
+  "fab_flash": {
+   "name": "Make flash memory",
+   "tier": 5
+  },
+  "display": {
+   "name": "Make display panels",
+   "tier": 5
+  },
+  "turbofan": {
+   "name": "Make turbofan engines",
+   "tier": 5
+  },
+  "materials": {
+   "name": "Make steel, aluminum, silicon, glass and polymers",
+   "tier": 5
+  }
+ },
+ "gates": {
+  "adult": "Adult novelty: age check at order and pickup, opaque pack.",
+  "supplement": "Dietary supplement rules (21 CFR 111), child-resistant pack for iron, separate room from candy.",
+  "drug": "Needs an approved or monograph drug, drug GMP (21 CFR 210/211), and a pharmacist where a prescription is required. Not made in v0.1.",
+  "cannabis": "State-licensed cannabis operator only, on its own premises. Never in the grocery facility and never shipped across state lines. Not made in v0.1.",
+  "aircraft": "FAA type and production certificates before any customer flies."
+ },
+ "products": {
+  "workshop_10k": {
+   "group": "projects",
+   "name": "BriansManufacturing $10.0K workshop package",
+   "steps": [
+    "print_plastic",
+    "route_sheet",
+    "hand_assembly",
+    "mold_large",
+    "appliance",
+    "kit"
+   ],
+   "final": "kit"
+  },
+  "bakery_10k": {
+   "group": "projects",
+   "name": "SophiesBakeries $10.0K kitchen package",
+   "steps": [
+    "sheet_metal",
+    "mold_large",
+    "board_assembly",
+    "appliance",
+    "kit"
+   ],
+   "final": "kit"
+  },
+  "phone": {
+   "group": "projects",
+   "name": "BriansBonerCores smartphone",
+   "steps": [
+    "fab_leading",
+    "fab_memory",
+    "fab_flash",
+    "chip_package",
+    "display",
+    "board_fab",
+    "board_assembly",
+    "cells",
+    "mill_metal",
+    "device_final"
+   ],
+   "final": "device_final"
+  },
+  "computer": {
+   "group": "projects",
+   "name": "BriansBonerCores mini-ITX computer",
+   "steps": [
+    "fab_leading",
+    "fab_memory",
+    "fab_flash",
+    "chip_package",
+    "board_fab",
+    "board_assembly",
+    "sheet_metal",
+    "device_final"
+   ],
+   "final": "device_final"
+  },
+  "robot": {
+   "group": "projects",
+   "name": "GrabABot household robot",
+   "steps": [
+    "mill_metal",
+    "turn_metal",
+    "mold_small",
+    "board_assembly",
+    "fab_mature",
+    "fab_leading",
+    "chip_package",
+    "cells",
+    "battery_pack",
+    "device_final"
+   ],
+   "final": "device_final"
+  },
+  "car": {
+   "group": "projects",
+   "name": "BriansElectricCars hybrid base",
+   "steps": [
+    "stamp_body",
+    "powertrain",
+    "cells",
+    "battery_pack",
+    "fab_mature",
+    "chip_package",
+    "mold_large",
+    "vehicle_final"
+   ],
+   "final": "vehicle_final"
+  },
+  "jet": {
+   "group": "projects",
+   "name": "BriansPrivateJets BPJ-1",
+   "steps": [
+    "composites",
+    "mill_metal",
+    "sheet_metal",
+    "turbofan",
+    "fab_mature",
+    "chip_package",
+    "aircraft_final"
+   ],
+   "final": "aircraft_final",
+   "gate": "aircraft"
+  },
+  "shelf": {
+   "group": "workshop goods",
+   "name": "Wood shelf",
+   "steps": [
+    "route_sheet",
+    "drill",
+    "hand_assembly"
+   ],
+   "final": "hand_assembly"
+  },
+  "bracket": {
+   "group": "workshop goods",
+   "name": "Aluminum bracket",
+   "steps": [
+    "route_sheet",
+    "drill"
+   ],
+   "final": "drill"
+  },
+  "candy_mold": {
+   "group": "workshop goods",
+   "name": "Food-grade silicone candy mold",
+   "steps": [
+    "print_plastic",
+    "cast_soft"
+   ],
+   "final": "cast_soft"
+  },
+  "foam_insert": {
+   "group": "workshop goods",
+   "name": "Foam packing insert",
+   "steps": [
+    "cut_foam"
+   ],
+   "final": "cut_foam"
+  },
+  "steel_part": {
+   "group": "workshop goods",
+   "name": "Machined steel part",
+   "steps": [
+    "mill_metal",
+    "measure"
+   ],
+   "final": "measure"
+  },
+  "gummy_roll": {
+   "group": "candy",
+   "name": "Gummy Roll",
+   "steps": [
+    "deposit_gummy",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "gummy_boners": {
+   "group": "candy",
+   "name": "Gummy Boners",
+   "steps": [
+    "print_plastic",
+    "cast_soft",
+    "deposit_gummy",
+    "wrap"
+   ],
+   "final": "wrap",
+   "gate": "adult"
+  },
+  "gummy_vitamin": {
+   "group": "candy",
+   "name": "Gummy Meds: vitamins and electrolytes",
+   "steps": [
+    "supplement",
+    "pack_retail"
+   ],
+   "final": "pack_retail",
+   "gate": "supplement"
+  },
+  "gummy_drug": {
+   "group": "candy",
+   "name": "Gummy Meds: medicines",
+   "steps": [
+    "supplement",
+    "pack_retail"
+   ],
+   "final": "pack_retail",
+   "gate": "drug"
+  },
+  "gummy_cannabis": {
+   "group": "candy",
+   "name": "Gummy Meds: THC and cannabinoids",
+   "steps": [
+    "supplement",
+    "pack_retail"
+   ],
+   "final": "pack_retail",
+   "gate": "cannabis"
+  },
+  "filled_cake": {
+   "group": "packaged food",
+   "name": "Cream-filled golden cake",
+   "steps": [
+    "fill_cake",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "woven_wheat": {
+   "group": "packaged food",
+   "name": "Woven wheat cracker",
+   "steps": [
+    "shred",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "cheese_square": {
+   "group": "packaged food",
+   "name": "Cheese square cracker",
+   "steps": [
+    "sheet_bake",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "wheat_thin": {
+   "group": "packaged food",
+   "name": "Thin sweet wheat cracker",
+   "steps": [
+    "sheet_bake",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "pretzel": {
+   "group": "packaged food",
+   "name": "Hard pretzel",
+   "steps": [
+    "bake_batch",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "nacho_chip": {
+   "group": "packaged food",
+   "name": "Nacho tortilla chip",
+   "steps": [
+    "masa",
+    "fry",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "corn_chip": {
+   "group": "packaged food",
+   "name": "Corn strip chip",
+   "steps": [
+    "masa",
+    "fry",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "potato_chip": {
+   "group": "packaged food",
+   "name": "Potato chip: plain, ridged, kettle",
+   "steps": [
+    "fry",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "cheese_puff": {
+   "group": "packaged food",
+   "name": "Cheese curl, puffed or crunchy",
+   "steps": [
+    "extrude",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "oat_ring": {
+   "group": "packaged food",
+   "name": "Toasted oat ring",
+   "steps": [
+    "extrude",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "marsh_oat": {
+   "group": "packaged food",
+   "name": "Oat shapes with marshmallow bits",
+   "steps": [
+    "extrude",
+    "deposit_gummy",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "cocoa_puff": {
+   "group": "packaged food",
+   "name": "Cocoa corn puff",
+   "steps": [
+    "extrude",
+    "season",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "nut_cereal": {
+   "group": "packaged food",
+   "name": "Crunchy wheat and barley nuggets",
+   "steps": [
+    "bake_batch",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "granola_bar": {
+   "group": "packaged food",
+   "name": "Crunchy granola bar",
+   "steps": [
+    "form_bar",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "protein_bar": {
+   "group": "packaged food",
+   "name": "Protein and energy bar",
+   "steps": [
+    "form_bar",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "fruit_bar": {
+   "group": "packaged food",
+   "name": "Fruit-filled cereal bar",
+   "steps": [
+    "form_bar",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "yogurt": {
+   "group": "chilled and frozen food",
+   "name": "Yogurt",
+   "steps": [
+    "culture",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "ice_cream": {
+   "group": "chilled and frozen food",
+   "name": "Ice cream",
+   "steps": [
+    "culture",
+    "freeze",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "guacamole": {
+   "group": "chilled and frozen food",
+   "name": "Guacamole",
+   "steps": [
+    "high_pressure",
+    "pack_retail"
+   ],
+   "final": "pack_retail"
+  },
+  "salsa": {
+   "group": "chilled and frozen food",
+   "name": "Salsa",
+   "steps": [
+    "acid_fill",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "hot_sauce": {
+   "group": "chilled and frozen food",
+   "name": "Green jalapeño sauce",
+   "steps": [
+    "acid_fill",
+    "wrap"
+   ],
+   "final": "wrap"
+  },
+  "home_yogurt": {
+   "group": "chilled and frozen food",
+   "name": "Yogurt, home batch",
+   "steps": [
+    "small_kitchen"
+   ],
+   "final": "small_kitchen"
+  },
+  "home_granola": {
+   "group": "chilled and frozen food",
+   "name": "Granola bars, home batch",
+   "steps": [
+    "small_kitchen"
+   ],
+   "final": "small_kitchen"
+  },
+  "home_guac": {
+   "group": "chilled and frozen food",
+   "name": "Fresh guacamole, eaten the same day",
+   "steps": [
+    "small_kitchen"
+   ],
+   "final": "small_kitchen"
+  }
+ }
+}

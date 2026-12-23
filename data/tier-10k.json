@@ -1,0 +1,32 @@
+{
+ "tier": "$10.0K", "revision": "0.1", "priced_on": "2026-12-23",
+ "ceiling_usd": 10000, "monthly_fraction": 0.3333333333, "sales_tax": 0.08,
+ "items": [
+  {"id":"printer","name":"Bambu Lab H2D Laser Full Combo, 10 W","list":2149.00,"now":2049.00,"life_y":5,"src":"https://mizumakes.com/posts/bambu-lab-extended-black-friday-prices-december-2026/ ; https://beamandscan.com/bambu-lab-h2d-review/"},
+  {"id":"router","name":"Carbide 3D Shapeoko 5.1 Pro 2x2","list":2980.00,"now":2980.00,"life_y":8,"src":"https://cncrouterinfo.com/routers/shapeoko-5-pro-2x2/"},
+  {"id":"spindle","name":"Carbide 3D 65 mm VFD spindle kit, 1,200 W, 110 V","list":750.00,"now":750.00,"life_y":5,"src":"https://toolstoday.com/carbide-3d-c3d-vfdspindlekit-65mm-vfd-spindle-kit.html"},
+  {"id":"drill","name":"WEN 4214T 12 in variable-speed drill press","list":309.60,"now":309.60,"life_y":12,"src":"https://wenproducts.com/products/wen-4214t-12-in-variable-speed-drill-press"},
+  {"id":"vac","name":"Bosch VAC090AH HEPA dust extractor","list":649.00,"now":539.00,"life_y":7,"src":"https://www.popularwoodworking.com/toolreviews/dust-extractor-showdown/ ; https://protablesawreviews.com/best-shop-vac-for-dust-collection/"},
+  {"id":"boot","name":"Carbide 3D Sweepy Pro dust boot","list":150.00,"now":150.00,"life_y":3,"src":"https://toolstoday.com/carbide-3d.html"},
+  {"id":"foam","name":"Hot Wire Foam Factory 3-in-1 kit","list":69.95,"now":69.95,"life_y":5,"src":"https://www.ebay.de/itm/335612693931"}
+ ],
+ "allowances": [
+  ["Cyclone separator for the extractor",120,10], ["End mills, drill bits, V-bits, collets",260,1],
+  ["Clamps, vise, spoilboard, fixture tape",200,4], ["Router enclosure, home-built panels",250,8],
+  ["Two workbenches",300,15], ["Cell computer, 2 cameras, smoke and current sensors",260,4],
+  ["Emergency stop and listed magnetic power switch",150,10], ["Calipers, square, scale",70,10],
+  ["Food-grade platinum silicone, casting resin, small vacuum chamber",260,2], ["Starter filament, about 5 kg",110,1],
+  ["Exhaust fan and duct to a window",90,5], ["Eye, ear and lung protection",80,2],
+  ["ABC extinguisher, smoke alarm, metal chip bin",105,8], ["Hand tools",100,10]
+ ],
+ "monthly_other": {"materials: wood, aluminum, filament, foam, resin (allowance)":900,"cutters and consumables (allowance)":120,"extractor filters and bags (allowance)":40,"maintenance and repairs (allowance)":60,"software subscriptions":0},
+ "kwh_usd": 0.182,
+ "circuit": {"volts":120,"amps":15,"continuous_hours":3,"continuous_fraction":0.8},
+ "loads": {"_note":"[maximum watts, assumed average fraction while in use]. Printer warm-up peak is an owner's measurement; extractor and foam values are assumptions.",
+  "spindle":[1440,0.45],"vac":[1150,0.85],"printer_warmup":[1650,1.0],"printer":[400,0.75],"drill":[600,0.40],"foam_wire":[100,0.80],"cell_computer":[60,0.70]},
+ "schedules": {
+  "routing day, printing overnight": {"weight":4,"runs":[["B","cell_computer",0,24],["B","printer",0,8],["A","spindle",9,12],["B","vac",9,12],["A","spindle",13,15],["B","vac",13,15],["A","drill",15.5,16.5],["B","printer_warmup",19.9,20],["B","printer",20,24]]},
+  "foam and casting day": {"weight":2,"runs":[["B","cell_computer",0,24],["B","printer",0,8],["B","foam_wire",10,13],["A","drill",14,15],["B","printer_warmup",15.9,16],["B","printer",16,24]]}
+ },
+ "open_machine_parts": {"_note":"Allowances for building the designs in docs/OPEN-MACHINES.md from the monthly fund","OM-F1 foam cutter":680,"OM-D1 drill cell":750,"OM-P1 printer":1100,"OM-R1 router cell":3200}
+}
